@@ -1,0 +1,25 @@
+{
+  "name": "@methodwhite/types-express",
+  "version": "5.0.7",
+  "description": "TypeScript definitions for Express.js - Secure fork",
+  "main": "index.d.ts",
+  "types": "index.d.ts",
+  "keywords": [
+    "typescript",
+    "definitions",
+    "express",
+    "types"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MethodWhite/types-express.git"
+  },
+  "author": {
+    "name": "MethodWhite",
+    "email": "MethodWhite.developer@gmail.com"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
